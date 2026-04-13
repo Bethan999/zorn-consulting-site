@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zorn Consulting | Personal Cybersecurity & Identity Hardening</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body { background-color: #0a0a0a; color: #ededed; }
+        .gradient-text {
+            background: linear-gradient(90deg, #3b82f6, #60a5fa);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+    </style>
+</head>
+<body class="font-sans antialiased">
+
+    <nav class="p-6 flex justify-between items-center max-w-6xl mx-auto">
+        <div class="text-xl font-bold tracking-tighter uppercase">Zorn Consulting</div>
+        <div class="space-x-6 text-sm font-medium text-gray-400">
+            <a href="#services" class="hover:text-blue-500 transition">Services</a>
+            <a href="https://linkedin.com/in/ethanzorn" class="hover:text-blue-500 transition">LinkedIn</a>
+            <a href="mailto:ethan@zornconsulting.org" class="bg-blue-600 text-white px-4 py-2 rounded-md hover:bg-blue-700 transition">Secure Audit</a>
+        </div>
+    </nav>
+
+    <header class="py-24 px-6 text-center max-w-4xl mx-auto">
+        <h1 class="text-5xl md:text-7xl font-extrabold tracking-tight mb-6">
+            Enterprise Security for your <span class="gradient-text">Private Life.</span>
+        </h1>
+        <p class="text-xl text-gray-400 mb-10 leading-relaxed">
+            Corporate IT secures your office. I secure your identity, your family, and your digital footprint. High-touch, nitty-gritty configuration for high-impact individuals.
+        </p>
+        <div class="flex flex-col md:flex-row justify-center gap-4">
+            <a href="mailto:ethan@zornconsulting.org" class="bg-white text-black font-bold py-4 px-8 rounded-lg hover:bg-gray-200 transition">Begin Hardening</a>
+            <div class="py-4 px-8 border border-gray-800 rounded-lg text-gray-500">
+                Managed by Ethan J. Zorn
+            </div>
+        </div>
+    </header>
+
+    <section class="border-y border-gray-900 py-8 bg-black/50">
+        <div class="max-w-6xl mx-auto px-6 flex flex-wrap justify-center gap-8 opacity-50 grayscale hover:grayscale-0 transition duration-500">
+            <span class="font-mono text-sm">CompTIA Security+</span>
+            <span class="font-mono text-sm">CompTIA CySA+</span>
+            <span class="font-mono text-sm">CompTIA PenTest+</span>
+            <span class="font-mono text-sm">SSCP</span>
+            <span class="font-mono text-sm">ITIL Foundation</span>
+        </div>
+    </section>
+
+    <section id="services" class="py-24 px-6 max-w-6xl mx-auto">
+        <div class="grid md:grid-cols-3 gap-12">
+            <div class="space-y-4">
+                <div class="text-blue-500 text-3xl font-bold">01</div>
+                <h3 class="text-xl font-bold">Identity & Access</h3>
+                <p class="text-gray-400 text-sm leading-relaxed">Implementation of hardware MFA (YubiKeys), email aliasing, and credential isolation to prevent account takeover and SIM-swapping.</p>
+            </div>
+            <div class="space-y-4">
+                <div class="text-blue-500 text-3xl font-bold">02</div>
+                <h3 class="text-xl font-bold">Privacy Remediation</h3>
+                <p class="text-gray-400 text-sm leading-relaxed">Deep-clean of your public digital footprint. Takedown requests for 100+ data broker sites and OSINT-based vulnerability audits.</p>
+            </div>
+            <div class="space-y-4">
+                <div class="text-blue-500 text-3xl font-bold">03</div>
+                <h3 class="text-xl font-bold">Network Architecture</h3>
+                <p class="text-gray-400 text-sm leading-relaxed">VLAN segmentation of your home network, encrypted DNS configuration, and hardening of local storage/backups.</p>
+            </div>
+        </div>
+    </section>
+
+    <footer class="py-12 border-t border-gray-900 text-center text-gray-600 text-xs">
+        <p>&copy; 2026 Zorn Consulting LLC. | Overland Park, KS</p>
+        <p class="mt-2 font-mono uppercase tracking-widest">Digital Sovereignty Through Discipline</p>
+    </footer>
+
+</body>
+</html>
